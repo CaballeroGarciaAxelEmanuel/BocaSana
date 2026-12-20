@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Destinos principales de la barra inferior.
+     El ítem del centro está vacío y deshabilitado: deja el espacio para el FAB "+". -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/bnInicio"
+        android:icon="@drawable/ic_inicio"
+        android:title="Inicio" />
+    <item
+        android:id="@+id/bnCitas"
+        android:icon="@drawable/ic_calendario"
+        android:title="Citas" />
+    <item
+        android:id="@+id/bnEspacio"
+        android:enabled="false"
+        android:title="" />
+    <item
+        android:id="@+id/bnExpediente"
+        android:icon="@drawable/ic_carpeta"
+        android:title="Expediente" />
+    <item
+        android:id="@+id/bnPerfil"
+        android:icon="@drawable/ic_persona"
+        android:title="Perfil" />
+</menu>

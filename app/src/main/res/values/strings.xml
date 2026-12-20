@@ -1,0 +1,7 @@
+
+<resources>
+    <string name="app_name">BocaSana</string>
+    <string name="drawer_abrir">Abrir menú</string>
+    <string name="drawer_cerrar">Cerrar menú</string>
+    <string name="fab_agendar">Agendar nueva cita</string>
+</resources>

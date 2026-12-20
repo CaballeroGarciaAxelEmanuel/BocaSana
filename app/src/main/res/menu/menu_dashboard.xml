@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Options Menu del Dashboard: acciones de esta pantalla.
+     La campana se ve siempre como ícono; Actualizar y Ayuda van en los tres puntos. -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/opNotificaciones"
+        android:icon="@drawable/ic_campana"
+        android:title="Notificaciones"
+        app:showAsAction="always" />
+    <item
+        android:id="@+id/opActualizar"
+        android:title="Actualizar"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/opAyuda"
+        android:title="Ayuda"
+        app:showAsAction="never" />
+</menu>

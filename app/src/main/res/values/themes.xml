@@ -1,0 +1,97 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme (rediseño Boca Sana) -->
+    <style name="Base.Theme.BocaSana" parent="Theme.Material3.Light.NoActionBar">
+        <!-- Colores principales -->
+        <item name="colorPrimary">@color/bs_primario</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/paleta_lavanda</item>
+        <item name="colorOnPrimaryContainer">@color/bs_texto</item>
+
+        <item name="colorSecondary">@color/paleta_azul</item>
+        <item name="colorOnSecondary">@color/bs_texto</item>
+        <item name="colorSecondaryContainer">@color/paleta_azul_claro</item>
+        <item name="colorOnSecondaryContainer">@color/bs_texto</item>
+
+        <item name="colorTertiary">@color/paleta_rosa</item>
+        <item name="colorOnTertiary">@color/bs_texto</item>
+        <item name="colorTertiaryContainer">@color/paleta_rosa_claro</item>
+        <item name="colorOnTertiaryContainer">@color/bs_texto</item>
+
+        <!-- Fondos y textos -->
+        <item name="android:colorBackground">@color/bs_fondo</item>
+        <item name="colorOnBackground">@color/bs_texto</item>
+        <item name="colorSurface">@color/white</item>
+        <item name="colorOnSurface">@color/bs_texto</item>
+        <item name="colorSurfaceVariant">@color/bs_lila_suave</item>
+        <item name="colorOnSurfaceVariant">@color/bs_texto_secundario</item>
+        <item name="colorOutline">@color/bs_borde</item>
+
+        <!-- Barra de estado clara -->
+        <item name="android:statusBarColor">@color/bs_fondo</item>
+        <item name="android:windowLightStatusBar">true</item>
+
+        <!-- Tipografía Nunito (ver paso 1 de las instrucciones) -->
+        <item name="android:fontFamily">@font/nunito</item>
+        <item name="fontFamily">@font/nunito</item>
+
+        <!-- Estilos de componentes -->
+        <item name="materialButtonStyle">@style/BocaSana.Boton</item>
+        <item name="materialButtonOutlinedStyle">@style/BocaSana.Boton.Borde</item>
+        <item name="materialCardViewStyle">@style/BocaSana.Tarjeta</item>
+        <item name="textInputStyle">@style/BocaSana.Campo</item>
+    </style>
+
+    <style name="Theme.BocaSana" parent="Base.Theme.BocaSana" />
+
+    <!-- Botón principal: lila, esquinas de 16dp, sin mayúsculas -->
+    <style name="BocaSana.Boton" parent="Widget.Material3.Button">
+        <item name="android:minHeight">52dp</item>
+        <item name="cornerRadius">16dp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+
+    <!-- Botón secundario con borde -->
+    <style name="BocaSana.Boton.Borde" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:minHeight">52dp</item>
+        <item name="cornerRadius">16dp</item>
+        <item name="strokeColor">@color/bs_primario</item>
+        <item name="android:textColor">@color/bs_primario</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+
+    <!-- Tarjetas: esquinas de 20dp, sin borde -->
+    <style name="BocaSana.Tarjeta" parent="Widget.Material3.CardView.Filled">
+        <item name="cardCornerRadius">20dp</item>
+        <item name="cardBackgroundColor">@color/white</item>
+        <item name="strokeWidth">0dp</item>
+    </style>
+
+    <!-- Campos de texto (login) -->
+    <style name="BocaSana.Campo" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxCornerRadiusTopStart">16dp</item>
+        <item name="boxCornerRadiusTopEnd">16dp</item>
+        <item name="boxCornerRadiusBottomStart">16dp</item>
+        <item name="boxCornerRadiusBottomEnd">16dp</item>
+        <item name="boxStrokeColor">@color/bs_primario</item>
+        <item name="boxBackgroundColor">@color/white</item>
+    </style>
+
+    <!-- Estilo reutilizable para títulos de sección -->
+    <style name="BocaSana_Titulo">
+        <item name="android:fontFamily">@font/nunito</item>
+        <item name="android:textSize">20sp</item>
+        <item name="android:textColor">@color/bs_texto</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <!-- Indicador (pastilla) de la opción activa en la barra inferior -->
+    <style name="BocaSana.IndicadorNav" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">@color/paleta_lavanda</item>
+    </style>
+</resources>

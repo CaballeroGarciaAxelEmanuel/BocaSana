@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Navigation Drawer: solo opciones secundarias que no están en otro lugar.
+     Los submenús "Consultorio" y "Boca Sana" siguen el esquema del submenú "Inbox" del Lab 09. -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/dwConsultorio"
+        android:title="Consultorio">
+        <menu>
+            <item
+                android:id="@+id/dwComoLlegar"
+                android:icon="@drawable/ic_ubicacion"
+                android:title="Cómo llegar" />
+            <item
+                android:id="@+id/dwLlamar"
+                android:icon="@drawable/ic_telefono"
+                android:title="Llamar al consultorio" />
+            <item
+                android:id="@+id/dwWhatsapp"
+                android:icon="@drawable/ic_mensaje"
+                android:title="Escribir por WhatsApp" />
+            <item
+                android:id="@+id/dwHorario"
+                android:icon="@drawable/ic_reloj"
+                android:title="Horario de atención" />
+        </menu>
+    </item>
+
+    <item
+        android:id="@+id/dwApp"
+        android:title="Boca Sana">
+        <menu>
+            <item
+                android:id="@+id/dwCompartir"
+                android:icon="@drawable/ic_compartir"
+                android:title="Compartir la app" />
+            <item
+                android:id="@+id/dwAcerca"
+                android:icon="@drawable/ic_info"
+                android:title="Acerca de" />
+        </menu>
+    </item>
+
+    <group android:id="@+id/grupoSesion">
+        <item
+            android:id="@+id/dwSalir"
+            android:icon="@drawable/ic_salir"
+            android:title="Cerrar sesión" />
+    </group>
+</menu>

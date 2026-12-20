@@ -1,0 +1,75 @@
+package com.bocasana.app
+
+import android.content.Context
+import org.json.JSONArray
+import org.json.JSONObject
+import java.text.SimpleDateFormat
+import java.util.Date
+import java.util.Locale
+
+data class Cita(
+    val consulta: String,
+    val fecha: String,
+    val hora: String,
+    val pago: String,
+    val molestia: Int,
+    val recordatorio: Boolean
+)
+
+object CitasStorage {
+
+    private const val PREFS = "bocasana"
+    private const val CLAVE = "citas"
+    private val formato = SimpleDateFormat("dd/MM/yyyy HH:mm", Locale.getDefault())
+
+    fun guardar(context: Context, cita: Cita) {
+        val prefs = context.getSharedPreferences(PREFS, Context.MODE_PRIVATE)
+        val lista = JSONArray(prefs.getString(CLAVE, "[]"))
+        val obj = JSONObject()
+        obj.put("consulta", cita.consulta)
+        obj.put("fecha", cita.fecha)
+        obj.put("hora", cita.hora)
+        obj.put("pago", cita.pago)
+        obj.put("molestia", cita.molestia)
+        obj.put("recordatorio", cita.recordatorio)
+        lista.put(obj)
+        prefs.edit().putString(CLAVE, lista.toString()).apply()
+    }
+
+    fun todas(context: Context): List<Cita> {
+        val prefs = context.getSharedPreferences(PREFS, Context.MODE_PRIVATE)
+        val lista = JSONArray(prefs.getString(CLAVE, "[]"))
+        val citas = mutableListOf<Cita>()
+        for (i in 0 until lista.length()) {
+            val o = lista.getJSONObject(i)
+            citas.add(
+                Cita(
+                    o.getString("consulta"),
+                    o.getString("fecha"),
+                    o.getString("hora"),
+                    o.getString("pago"),
+                    o.getInt("molestia"),
+                    o.getBoolean("recordatorio")
+                )
+            )
+        }
+        return citas
+    }
+
+    private fun fechaHora(cita: Cita): Date? =
+        try {
+            formato.parse("${cita.fecha} ${cita.hora}")
+        } catch (e: Exception) {
+            null
+        }
+
+    fun proxima(context: Context): Cita? {
+        val ahora = Date()
+        return todas(context)
+            .filter { val d = fechaHora(it); d != null && d.after(ahora) }
+            .minByOrNull { fechaHora(it)!!.time }
+    }
+
+    fun delDia(context: Context, fecha: String): List<Cita> =
+        todas(context).filter { it.fecha == fecha }.sortedBy { it.hora }
+}

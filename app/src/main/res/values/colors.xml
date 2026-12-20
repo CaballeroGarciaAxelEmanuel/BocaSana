@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Tu paleta -->
+    <color name="paleta_lavanda">#CDB4DB</color>
+    <color name="paleta_rosa_claro">#FFC8DD</color>
+    <color name="paleta_rosa">#FFAFCC</color>
+    <color name="paleta_azul_claro">#BDE0FE</color>
+    <color name="paleta_azul">#A2D2FF</color>
+
+    <!-- Colores de apoyo del rediseño (Figma) -->
+    <color name="bs_primario">#9B7BB8</color>          <!-- botones principales, seleccionados -->
+    <color name="bs_lila_suave">#F0E8F4</color>        <!-- pestaña activa, fondos suaves -->
+    <color name="bs_fondo">#FAF8FC</color>             <!-- fondo de pantallas -->
+    <color name="bs_texto">#2E2A3B</color>             <!-- texto principal -->
+    <color name="bs_texto_secundario">#6B6478</color>  <!-- texto secundario -->
+    <color name="bs_borde">#E6DFEA</color>             <!-- bordes de campos y divisores -->
+    <color name="bs_logo">#477A80</color>              <!-- icono del diente -->
+
+    <!-- Fondos de tarjeta por tipo de consulta -->
+    <color name="bs_urgencia_fondo">#FFE3ED</color>
+    <color name="bs_limpieza_fondo">#DCEFFF</color>
+    <color name="bs_revision_fondo">#F1E9F5</color>
+
+    <!-- Nombres anteriores: se conservan para que tus layouts no fallen -->
+    <color name="teal_primary">@color/bs_primario</color>
+    <color name="teal_container">@color/paleta_azul_claro</color>
+    <color name="teal_dark">@color/bs_texto</color>
+</resources>

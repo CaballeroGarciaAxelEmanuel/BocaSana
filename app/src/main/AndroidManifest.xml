@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.BocaSana"
+        tools:targetApi="31">
+
+        <activity
+            android:name=".LoginActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".MainActivity" android:exported="false" />
+        <activity android:name=".AgendarCitaActivity" android:exported="false" />
+        <activity android:name=".DetalleCitaActivity" android:exported="false" />
+        <activity android:name=".NotificacionesActivity" android:exported="false" />
+        <activity android:name=".CitasActivity" android:exported="false" />
+        <activity android:name=".ExpedienteActivity" android:exported="false" />
+        <activity android:name=".DentistaActivity" android:exported="false" />
+        <activity android:name=".PerfilActivity" android:exported="false" />
+        <activity android:name=".AltaPacienteActivity" android:exported="false" />
+        <activity android:name=".PacientesActivity" android:exported="false" />
+        <activity android:name=".EditarPacienteActivity" android:exported="false" />
+
+        <!-- Recordatorios de cita (24 h y 1 h antes) -->
+        <receiver android:name=".RecordatorioReceiver" android:exported="false" />
+    </application>
+</manifest>
